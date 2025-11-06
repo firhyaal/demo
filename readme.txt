@@ -1,1 +1,2 @@
-my name is Firhyaal SOULE.hello
+my name is Firhyaal SOULE.
+I'm in L2 IRT.
